@@ -48,8 +48,7 @@ Solution Discovery · Technical Design · Code Review · Mentoring · Unit & Int
 | :--- | :--- |
 | **Backend & Data** | <img src="https://skillicons.dev/icons?i=cs" width="20" height="20" align="middle" alt=""> C# · <img src="https://skillicons.dev/icons?i=dotnet" width="20" height="20" align="middle" alt=""> .NET / ASP.NET Core · <img src="https://skillicons.dev/icons?i=postgres" width="20" height="20" align="middle" alt=""> PostgreSQL · <img src="https://skillicons.dev/icons?i=redis" width="20" height="20" align="middle" alt=""> Redis · EF Core · Hangfire · SQL Server · Oracle · MySQL |
 | **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws" width="20" height="20" align="middle" alt=""> AWS · <img src="https://skillicons.dev/icons?i=cloudflare" width="20" height="20" align="middle" alt=""> Cloudflare · <img src="https://skillicons.dev/icons?i=docker" width="20" height="20" align="middle" alt=""> Docker · <img src="https://skillicons.dev/icons?i=githubactions" width="20" height="20" align="middle" alt=""> GitHub Actions |
-| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="middle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="middle" alt=""> React / React Native · JavaScript · <img src="https://skillicons.dev/icons?i=expo" width="20" height="20" align="middle" alt=""> Expo |
-
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="middle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="middle" alt=""> React / React Native · JavaScript · <img src="https://cdn.simpleicons.org/expo/888888" width="20" height="20" align="middle" alt=""> Expo |
 | **AI & Developer Tools** | GitHub Copilot · Claude Code · MCP · Git |
 
 ## Certification
