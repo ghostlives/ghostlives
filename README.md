@@ -46,10 +46,16 @@ Solution Discovery · Technical Design · Code Review · Mentoring · Unit & Int
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Backend & Data** | <img src="https://skillicons.dev/icons?i=cs" width="20" height="20" align="middle" alt=""> C# · <img src="https://skillicons.dev/icons?i=dotnet" width="20" height="20" align="middle" alt=""> .NET / ASP.NET Core · <img src="https://skillicons.dev/icons?i=postgres" width="20" height="20" align="middle" alt=""> PostgreSQL · <img src="https://skillicons.dev/icons?i=redis" width="20" height="20" align="middle" alt=""> Redis · EF Core · Hangfire · SQL Server · Oracle · MySQL |
-| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws" width="20" height="20" align="middle" alt=""> AWS · <img src="https://skillicons.dev/icons?i=cloudflare" width="20" height="20" align="middle" alt=""> Cloudflare · <img src="https://skillicons.dev/icons?i=docker" width="20" height="20" align="middle" alt=""> Docker · <img src="https://skillicons.dev/icons?i=githubactions" width="20" height="20" align="middle" alt=""> GitHub Actions |
-| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="middle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="middle" alt=""> React / React Native · JavaScript · <img src="https://cdn.simpleicons.org/expo/888888" width="20" height="20" align="middle" alt=""> Expo |
-| **AI & Developer Tools** | GitHub Copilot · Claude Code · MCP · Git |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cs" width="20" height="20" align="middle" alt=""> C# · <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="middle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=js" width="20" height="20" align="middle" alt=""> JavaScript · SQL · <img src="https://skillicons.dev/icons?i=php" width="20" height="20" align="middle" alt=""> PHP |
+| **Backend** | <img src="https://skillicons.dev/icons?i=dotnet" width="20" height="20" align="middle" alt=""> .NET / ASP.NET Core · EF Core · MediatR · Hangfire · <img src="https://skillicons.dev/icons?i=nodejs" width="20" height="20" align="middle" alt=""> Node.js |
+| **Database & Caching** | <img src="https://skillicons.dev/icons?i=postgres" width="20" height="20" align="middle" alt=""> PostgreSQL · SQL Server · Oracle · <img src="https://skillicons.dev/icons?i=mysql" width="20" height="20" align="middle" alt=""> MySQL · <img src="https://skillicons.dev/icons?i=redis" width="20" height="20" align="middle" alt=""> Redis · Valkey |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="middle" alt=""> React / React Native · <img src="https://skillicons.dev/icons?i=redux" width="20" height="20" align="middle" alt=""> Redux Toolkit · <img src="https://cdn.simpleicons.org/expo/888888" width="20" height="20" align="middle" alt=""> Expo |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws" width="20" height="20" align="middle" alt=""> AWS · <img src="https://skillicons.dev/icons?i=cloudflare" width="20" height="20" align="middle" alt=""> Cloudflare · <img src="https://skillicons.dev/icons?i=docker" width="20" height="20" align="middle" alt=""> Docker · <img src="https://skillicons.dev/icons?i=githubactions" width="20" height="20" align="middle" alt=""> GitHub Actions · Azure DevOps |
+| **Messaging & Storage** | AWS SQS · Amazon S3 · MinIO |
+| **Observability** | OpenSearch · <img src="https://skillicons.dev/icons?i=elasticsearch" width="20" height="20" align="middle" alt=""> Elasticsearch · Splunk · New Relic · CloudWatch |
+| **Testing** | xUnit · Moq · <img src="https://skillicons.dev/icons?i=jest" width="20" height="20" align="middle" alt=""> Jest · Playwright |
+| **Identity & Security** | Auth0 · Keycloak · OAuth 2.0 · OpenID Connect |
+| **AI & Agent Tooling** | GitHub Copilot · Claude Code · OpenAI Codex · MCP · <img src="https://skillicons.dev/icons?i=git" width="20" height="20" align="middle" alt=""> Git |
 
 ## Certification
 
