@@ -44,21 +44,33 @@
 
 ## Engineering Expertise
 
-**AI & Agents** — Agent Harness · MCP · LLM Integration · AI Vision
+### AI & Agent Engineering
 
-**Backend & Data** — <img src="assets/technology/csharp.svg" width="18" height="18" alt=""> C# &nbsp; <img src="assets/technology/dotnet.svg" width="18" height="18" alt=""> .NET / ASP.NET Core &nbsp; <img src="assets/technology/postgresql.svg" width="18" height="18" alt=""> PostgreSQL &nbsp; <img src="assets/technology/redis.svg" width="18" height="18" alt=""> Redis &nbsp; EF Core
+Agent Harness · Agent Runtime · MCP Integration · Agent Orchestration · Context Engineering · LLM Integration · AI Vision
 
-**Architecture** — Microservices · Distributed Systems · Event-driven Architecture
+### Software Architecture
 
-**Cloud & DevOps** — AWS &nbsp; <img src="assets/technology/cloudflare.svg" width="18" height="18" alt=""> Cloudflare &nbsp; <img src="assets/technology/docker.svg" width="18" height="18" alt=""> Docker &nbsp; <img src="assets/technology/actions.svg" width="18" height="18" alt=""> GitHub Actions
+Microservices · Distributed Systems · Event-driven Architecture · API Design
 
-**Frontend & Mobile** — <img src="assets/technology/typescript.svg" width="18" height="18" alt=""> TypeScript &nbsp; <img src="assets/technology/react.svg" width="18" height="18" alt=""> React / React Native &nbsp; Expo
+### Technology Stack
 
-## Current Focus
+**Backend & Data**
 
-- AI agent orchestration and harness engineering
-- Model Context Protocol (MCP)
-- Reliable AI infrastructure and distributed systems
+<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis&theme=dark" height="36" alt="C# · .NET / ASP.NET Core · PostgreSQL · Redis · EF Core">
+
+C# · .NET / ASP.NET Core · PostgreSQL · Redis · EF Core
+
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,githubactions&theme=dark" height="36" alt="AWS · Cloudflare · Docker · GitHub Actions">
+
+AWS · Cloudflare · Docker · GitHub Actions
+
+**Frontend & Mobile**
+
+<img src="https://skillicons.dev/icons?i=ts,react,expo&theme=dark" height="36" alt="TypeScript · React · React Native · Expo">
+
+TypeScript · React · React Native · Expo
 
 ## Certification
 
