@@ -46,16 +46,16 @@ Solution Discovery · Technical Design · Code Review · Mentoring · Unit & Int
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cs" width="20" height="20" align="middle" alt=""> C# · <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="middle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=js" width="20" height="20" align="middle" alt=""> JavaScript · SQL · <img src="https://skillicons.dev/icons?i=php" width="20" height="20" align="middle" alt=""> PHP |
-| **Backend** | <img src="https://skillicons.dev/icons?i=dotnet" width="20" height="20" align="middle" alt=""> .NET / ASP.NET Core · EF Core · MediatR · Hangfire · <img src="https://skillicons.dev/icons?i=nodejs" width="20" height="20" align="middle" alt=""> Node.js |
-| **Database & Caching** | <img src="https://skillicons.dev/icons?i=postgres" width="20" height="20" align="middle" alt=""> PostgreSQL · SQL Server · Oracle · <img src="https://skillicons.dev/icons?i=mysql" width="20" height="20" align="middle" alt=""> MySQL · <img src="https://skillicons.dev/icons?i=redis" width="20" height="20" align="middle" alt=""> Redis · Valkey |
-| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="middle" alt=""> React / React Native · <img src="https://skillicons.dev/icons?i=redux" width="20" height="20" align="middle" alt=""> Redux Toolkit · <img src="https://cdn.simpleicons.org/expo/888888" width="20" height="20" align="middle" alt=""> Expo |
-| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws" width="20" height="20" align="middle" alt=""> AWS · <img src="https://skillicons.dev/icons?i=cloudflare" width="20" height="20" align="middle" alt=""> Cloudflare · <img src="https://skillicons.dev/icons?i=docker" width="20" height="20" align="middle" alt=""> Docker · <img src="https://skillicons.dev/icons?i=githubactions" width="20" height="20" align="middle" alt=""> GitHub Actions · Azure DevOps |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cs" width="16" height="16" alt="">&nbsp;C# · <img src="https://skillicons.dev/icons?i=ts" width="16" height="16" alt="">&nbsp;TypeScript · <img src="https://skillicons.dev/icons?i=js" width="16" height="16" alt="">&nbsp;JavaScript · SQL · <img src="https://skillicons.dev/icons?i=php" width="16" height="16" alt="">&nbsp;PHP |
+| **Backend** | <img src="https://skillicons.dev/icons?i=dotnet" width="16" height="16" alt="">&nbsp;.NET / ASP.NET Core · EF Core · MediatR · Hangfire · <img src="https://skillicons.dev/icons?i=nodejs" width="16" height="16" alt="">&nbsp;Node.js |
+| **Database & Caching** | <img src="https://skillicons.dev/icons?i=postgres" width="16" height="16" alt="">&nbsp;PostgreSQL · SQL Server · Oracle · <img src="https://skillicons.dev/icons?i=mysql" width="16" height="16" alt="">&nbsp;MySQL · <img src="https://skillicons.dev/icons?i=redis" width="16" height="16" alt="">&nbsp;Redis · Valkey |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react" width="16" height="16" alt="">&nbsp;React / React Native · <img src="https://skillicons.dev/icons?i=redux" width="16" height="16" alt="">&nbsp;Redux Toolkit · <img src="https://cdn.simpleicons.org/expo/888888" width="16" height="16" alt="">&nbsp;Expo |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws" width="16" height="16" alt="">&nbsp;AWS · <img src="https://skillicons.dev/icons?i=cloudflare" width="16" height="16" alt="">&nbsp;Cloudflare · <img src="https://skillicons.dev/icons?i=docker" width="16" height="16" alt="">&nbsp;Docker · <img src="https://skillicons.dev/icons?i=githubactions" width="16" height="16" alt="">&nbsp;GitHub Actions · Azure DevOps |
 | **Messaging & Storage** | AWS SQS · Amazon S3 · MinIO |
-| **Observability** | OpenSearch · <img src="https://skillicons.dev/icons?i=elasticsearch" width="20" height="20" align="middle" alt=""> Elasticsearch · Splunk · New Relic · CloudWatch |
-| **Testing** | xUnit · Moq · <img src="https://skillicons.dev/icons?i=jest" width="20" height="20" align="middle" alt=""> Jest · Playwright |
+| **Observability** | OpenSearch · <img src="https://skillicons.dev/icons?i=elasticsearch" width="16" height="16" alt="">&nbsp;Elasticsearch · Splunk · New Relic · CloudWatch |
+| **Testing** | xUnit · Moq · <img src="https://skillicons.dev/icons?i=jest" width="16" height="16" alt="">&nbsp;Jest · Playwright |
 | **Identity & Security** | Auth0 · Keycloak · OAuth 2.0 · OpenID Connect |
-| **AI & Agent Tooling** | GitHub Copilot · Claude Code · OpenAI Codex · MCP · <img src="https://skillicons.dev/icons?i=git" width="20" height="20" align="middle" alt=""> Git |
+| **AI & Agent Tooling** | GitHub Copilot · Claude Code · OpenAI Codex · MCP · <img src="https://skillicons.dev/icons?i=git" width="16" height="16" alt="">&nbsp;Git |
 
 ## Certification
 
