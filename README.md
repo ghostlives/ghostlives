@@ -1,10 +1,11 @@
 # Binh Vu Nguyen
 
-**AI Agent Harness Engineer · Technical Lead**
+**AI Agent Harness Engineer | Technical Lead**  
+AI Engineering · Software Architecture
 
-*Building reliable AI agents and scalable software platforms.*
+Building reliable AI agents, scalable platforms, and developer tools.
 
-[LinkedIn](https://www.linkedin.com/in/binh-vu-nguyen/) · [G Solutions](https://github.com/gsolutions-labs)
+[LinkedIn](https://www.linkedin.com/in/binh-vu-nguyen/) · [G Solutions](https://github.com/gsolutions-labs) · [Credentials](https://www.credly.com/badges/48b950d3-29b9-42d6-bf5c-516b5c0ba154)
 
 ## Featured Projects
 
