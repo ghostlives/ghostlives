@@ -16,21 +16,41 @@ Building reliable AI agents, scalable platforms, and developer tools.
 | **GRemote** | MCP-based remote development and automation.<br><sub>MCP · Remote Execution · Developer Tools</sub> |
 | **UI Inspector** | AI-assisted tooling for UI inspection and development.<br><sub>Developer Tools · UI Automation</sub> |
 
+## Professional Experience
+
+**FPT Software — Principal Software Engineer · Technical Lead**  
+<sub>Jan 2022 – Present | Automotive Logistics & Transportation</sub>
+
+- AI agent harness engineering for SDLC workflows, agent orchestration, reusable skills, MCP and specification-driven development.
+- Technical leadership, solution discovery, architecture, code review and mentoring.
+- .NET microservices, React applications, AWS infrastructure, CI/CD and production reliability.
+
+**FPT Software — Software Engineer · Technical Lead**  
+<sub>Oct 2015 – 2021 | Banking & Enterprise Business Applications</sub>
+
+- Technical design, full-stack development, database engineering and system integration.
+- Code review, testing, maintenance and collaboration with onshore and offshore teams.
+
 ## Engineering Expertise
 
 **AI & Agent Engineering**  
-Agent Harness · Agent Runtime · MCP Integration · Agent Orchestration · Context Engineering · LLM Integration · AI Vision
+Agent Harness Design · Agent Orchestration · Context Engineering · MCP · Specification-Driven Development (SDD) · Agent Skills · Tool Integration · Independent Evaluation · Checkpoint Recovery · LLM Integration · AI Vision
 
 **Software Architecture**  
-Microservices · Distributed Systems · Event-driven Architecture · API Design
+Microservices · Event-driven Architecture · REST API Design · Cloud-native Architecture
+
+**Technical Leadership & Engineering Practices**  
+Solution Discovery · Technical Design · Code Review · Mentoring · Unit & Integration Testing · CI/CD · Production Troubleshooting
 
 ## Technology Stack
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Backend & Data** | <img src="https://skillicons.dev/icons?i=cs" width="20" height="20" align="middle" alt=""> C# · <img src="https://skillicons.dev/icons?i=dotnet" width="20" height="20" align="middle" alt=""> .NET / ASP.NET Core · <img src="https://skillicons.dev/icons?i=postgres" width="20" height="20" align="middle" alt=""> PostgreSQL · <img src="https://skillicons.dev/icons?i=redis" width="20" height="20" align="middle" alt=""> Redis · EF Core |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=cs" width="20" height="20" align="middle" alt=""> C# · <img src="https://skillicons.dev/icons?i=dotnet" width="20" height="20" align="middle" alt=""> .NET / ASP.NET Core · <img src="https://skillicons.dev/icons?i=postgres" width="20" height="20" align="middle" alt=""> PostgreSQL · <img src="https://skillicons.dev/icons?i=redis" width="20" height="20" align="middle" alt=""> Redis · EF Core · Hangfire · SQL Server · Oracle · MySQL |
 | **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws" width="20" height="20" align="middle" alt=""> AWS · <img src="https://skillicons.dev/icons?i=cloudflare" width="20" height="20" align="middle" alt=""> Cloudflare · <img src="https://skillicons.dev/icons?i=docker" width="20" height="20" align="middle" alt=""> Docker · <img src="https://skillicons.dev/icons?i=githubactions" width="20" height="20" align="middle" alt=""> GitHub Actions |
-| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="middle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="middle" alt=""> React / React Native · <img src="https://skillicons.dev/icons?i=expo" width="20" height="20" align="middle" alt=""> Expo |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="middle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="middle" alt=""> React / React Native · JavaScript · <img src="https://skillicons.dev/icons?i=expo" width="20" height="20" align="middle" alt=""> Expo |
+
+| **AI & Developer Tools** | GitHub Copilot · Claude Code · MCP · Git |
 
 ## Certification
 
