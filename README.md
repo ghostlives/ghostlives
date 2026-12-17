@@ -6,7 +6,7 @@ Building reliable AI agents, scalable platforms, and developer tools.
 
 <a href="https://www.linkedin.com/in/binh-vu-nguyen/"><img src="https://img.shields.io/badge/LinkedIn-24292f?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" height="22"></a> &nbsp; <a href="https://github.com/gsolutions-labs"><img src="https://img.shields.io/badge/G%20Solutions-24292f?style=flat&logo=github&logoColor=white" alt="G Solutions" height="22"></a> &nbsp; <a href="https://www.credly.com/badges/48b950d3-29b9-42d6-bf5c-516b5c0ba154"><img src="https://img.shields.io/badge/Credentials-24292f?style=flat&logo=credly&logoColor=white" alt="Credentials" height="22"></a>
 
-## Featured Projects
+## Independent Projects
 
 | Project | Description |
 | :--- | :--- |
