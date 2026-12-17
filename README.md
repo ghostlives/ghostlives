@@ -34,4 +34,4 @@ Microservices · Distributed Systems · Event-driven Architecture · API Design
 
 ## Certification
 
-**Claude Certified Architect – Professional**
+**[Claude Certified Architect – Professional](https://www.credly.com/badges/48b950d3-29b9-42d6-bf5c-516b5c0ba154)** · [Verify credential](https://www.credly.com/badges/48b950d3-29b9-42d6-bf5c-516b5c0ba154)
