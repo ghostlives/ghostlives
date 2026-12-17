@@ -1,8 +1,6 @@
 # Binh Vu Nguyen
 
-**AI Agent Harness Engineer | Technical Lead**  
-Co-founder of [G Solutions](https://github.com/gsolutions-labs)  
-AI Engineering · Software Architecture
+**AI Agent Harness Engineer | Technical Lead | Co-founder of [G Solutions](https://github.com/gsolutions-labs)**  
 
 Building reliable AI agents, scalable platforms, and developer tools.
 
