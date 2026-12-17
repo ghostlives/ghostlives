@@ -11,41 +11,48 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧩 AI Platform</h3>
-      <p>Provider-agnostic AI infrastructure and a unified API gateway.</p>
-      <sub>Cloudflare · API Architecture · LLM Integration</sub>
+      <p><code>AP</code> &nbsp;<strong>AI Platform</strong></p>
+      <p>Unified gateway for multiple AI providers.</p>
+      <em>AI Infrastructure · Cloudflare · API Architecture</em>
     </td>
     <td width="50%" valign="top">
-      <h3>🔀 AgentFlow</h3>
-      <p>AI agent orchestration and development workflows.</p>
-      <sub>Agent Harness · Task Delegation · Session Management</sub>
+      <p><code>AF</code> &nbsp;<strong>AgentFlow</strong></p>
+      <p>AI agent orchestration and task workflows.</p>
+      <em>Agent Harness · Delegation · Session Management</em>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💰 SpendBun</h3>
+      <p><img src="assets/projects/spendbun.png" width="30" height="30" alt=""> &nbsp;<strong>SpendBun</strong></p>
       <p>AI-powered personal finance and transaction assistance.</p>
-      <sub>React Native · Expo · AI Vision</sub>
+      <em>React Native · Expo · AI Vision</em>
     </td>
     <td width="50%" valign="top">
-      <h3>🖥️ GRemote</h3>
-      <p>MCP-based remote development and computer automation.</p>
-      <sub>MCP · Remote Execution · Developer Tools</sub>
+      <p><img src="assets/projects/gremote.webp" width="30" height="30" alt=""> &nbsp;<strong>GRemote</strong></p>
+      <p>MCP-based remote development and automation.</p>
+      <em>MCP · Remote Execution · Developer Tools</em>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><img src="assets/projects/ui-inspector.png" width="30" height="30" alt=""> &nbsp;<strong>UI Inspector</strong></p>
+      <p>AI-assisted tooling for UI inspection and development.</p>
+      <em>Developer Tools · UI Automation</em>
     </td>
   </tr>
 </table>
 
-**UI Inspector** — AI-assisted developer tooling for UI inspection and development.
-
 ## Engineering Expertise
 
-| | Technologies & Disciplines |
-| :--- | :--- |
-| **AI & Agents** | Agent Harness · MCP · LLM Integration · AI Vision |
-| **Backend & Systems** | C# · .NET · ASP.NET Core · EF Core · PostgreSQL · Redis |
-| **Architecture** | Microservices · Distributed Systems · Event-driven Architecture |
-| **Cloud & DevOps** | AWS · Cloudflare · Docker · GitHub Actions |
-| **Frontend & Mobile** | TypeScript · React · React Native · Expo |
+**AI & Agents** — Agent Harness · MCP · LLM Integration · AI Vision
+
+**Backend & Data** — <img src="assets/technology/csharp.svg" width="18" height="18" alt=""> C# &nbsp; <img src="assets/technology/dotnet.svg" width="18" height="18" alt=""> .NET / ASP.NET Core &nbsp; <img src="assets/technology/postgresql.svg" width="18" height="18" alt=""> PostgreSQL &nbsp; <img src="assets/technology/redis.svg" width="18" height="18" alt=""> Redis &nbsp; EF Core
+
+**Architecture** — Microservices · Distributed Systems · Event-driven Architecture
+
+**Cloud & DevOps** — AWS &nbsp; <img src="assets/technology/cloudflare.svg" width="18" height="18" alt=""> Cloudflare &nbsp; <img src="assets/technology/docker.svg" width="18" height="18" alt=""> Docker &nbsp; <img src="assets/technology/actions.svg" width="18" height="18" alt=""> GitHub Actions
+
+**Frontend & Mobile** — <img src="assets/technology/typescript.svg" width="18" height="18" alt=""> TypeScript &nbsp; <img src="assets/technology/react.svg" width="18" height="18" alt=""> React / React Native &nbsp; Expo
 
 ## Current Focus
 
