@@ -8,69 +8,29 @@
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><code>AP</code> &nbsp;<strong>AI Platform</strong></p>
-      <p>Unified gateway for multiple AI providers.</p>
-      <em>AI Infrastructure · Cloudflare · API Architecture</em>
-    </td>
-    <td width="50%" valign="top">
-      <p><code>AF</code> &nbsp;<strong>AgentFlow</strong></p>
-      <p>AI agent orchestration and task workflows.</p>
-      <em>Agent Harness · Delegation · Session Management</em>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="assets/projects/spendbun.png" width="30" height="30" alt=""> &nbsp;<strong>SpendBun</strong></p>
-      <p>AI-powered personal finance and transaction assistance.</p>
-      <em>React Native · Expo · AI Vision</em>
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="assets/projects/gremote.webp" width="30" height="30" alt=""> &nbsp;<strong>GRemote</strong></p>
-      <p>MCP-based remote development and automation.</p>
-      <em>MCP · Remote Execution · Developer Tools</em>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <p><img src="assets/projects/ui-inspector.png" width="30" height="30" alt=""> &nbsp;<strong>UI Inspector</strong></p>
-      <p>AI-assisted tooling for UI inspection and development.</p>
-      <em>Developer Tools · UI Automation</em>
-    </td>
-  </tr>
-</table>
+| Project | Description |
+| :--- | :--- |
+| **AI Platform** | Unified gateway for multiple AI providers.<br><sub>AI Infrastructure · Cloudflare · API Architecture</sub> |
+| **AgentFlow** | AI agent orchestration and task workflows.<br><sub>Agent Harness · Delegation · Session Management</sub> |
+| **SpendBun** | AI-powered personal finance and transaction assistance.<br><sub>React Native · Expo · AI Vision</sub> |
+| **GRemote** | MCP-based remote development and automation.<br><sub>MCP · Remote Execution · Developer Tools</sub> |
+| **UI Inspector** | AI-assisted tooling for UI inspection and development.<br><sub>Developer Tools · UI Automation</sub> |
 
 ## Engineering Expertise
 
-### AI & Agent Engineering
-
+**AI & Agent Engineering**  
 Agent Harness · Agent Runtime · MCP Integration · Agent Orchestration · Context Engineering · LLM Integration · AI Vision
 
-### Software Architecture
-
+**Software Architecture**  
 Microservices · Distributed Systems · Event-driven Architecture · API Design
 
-### Technology Stack
+## Technology Stack
 
-**Backend & Data**
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis&theme=dark" height="36" alt="C# · .NET / ASP.NET Core · PostgreSQL · Redis · EF Core">
-
-C# · .NET / ASP.NET Core · PostgreSQL · Redis · EF Core
-
-**Cloud & DevOps**
-
-<img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,githubactions&theme=dark" height="36" alt="AWS · Cloudflare · Docker · GitHub Actions">
-
-AWS · Cloudflare · Docker · GitHub Actions
-
-**Frontend & Mobile**
-
-<img src="https://skillicons.dev/icons?i=ts,react,expo&theme=dark" height="36" alt="TypeScript · React · React Native · Expo">
-
-TypeScript · React · React Native · Expo
+| Domain | Technologies |
+| :--- | :--- |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=cs" width="20" height="20" align="middle" alt=""> C# · <img src="https://skillicons.dev/icons?i=dotnet" width="20" height="20" align="middle" alt=""> .NET / ASP.NET Core · <img src="https://skillicons.dev/icons?i=postgres" width="20" height="20" align="middle" alt=""> PostgreSQL · <img src="https://skillicons.dev/icons?i=redis" width="20" height="20" align="middle" alt=""> Redis · EF Core |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws" width="20" height="20" align="middle" alt=""> AWS · <img src="https://skillicons.dev/icons?i=cloudflare" width="20" height="20" align="middle" alt=""> Cloudflare · <img src="https://skillicons.dev/icons?i=docker" width="20" height="20" align="middle" alt=""> Docker · <img src="https://skillicons.dev/icons?i=githubactions" width="20" height="20" align="middle" alt=""> GitHub Actions |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" align="middle" alt=""> TypeScript · <img src="https://skillicons.dev/icons?i=react" width="20" height="20" align="middle" alt=""> React / React Native · <img src="https://skillicons.dev/icons?i=expo" width="20" height="20" align="middle" alt=""> Expo |
 
 ## Certification
 
