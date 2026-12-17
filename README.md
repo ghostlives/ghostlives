@@ -59,4 +59,9 @@ Solution Discovery · Technical Design · Code Review · Mentoring · Unit & Int
 
 ## Certification
 
-<img src="https://cdn.simpleicons.org/anthropic/D97757" width="20" height="20" alt="Anthropic">&nbsp; **[Claude Certified Architect – Professional](https://www.credly.com/badges/48b950d3-29b9-42d6-bf5c-516b5c0ba154)** · [Verify credential](https://www.credly.com/badges/48b950d3-29b9-42d6-bf5c-516b5c0ba154)
+<table>
+<tr>
+<td valign="middle"><a href="https://www.credly.com/badges/48b950d3-29b9-42d6-bf5c-516b5c0ba154"><img src="assets/certifications/claude-certified-architect.webp" width="80" height="80" alt="Claude Certified Architect badge"></a></td>
+<td valign="middle"><strong>Claude Certified Architect – Professional</strong><br>Issued by Anthropic<br><a href="https://www.credly.com/badges/48b950d3-29b9-42d6-bf5c-516b5c0ba154">Verify credential</a></td>
+</tr>
+</table>
